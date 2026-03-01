@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>727</width>
+    <height>423</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <item row="0" column="0">
+     <widget class="QFrame" name="frame">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="0" column="0">
+        <widget class="QToolBox" name="toolBox">
+         <property name="whatsThis">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;平均骰子系数(Mean Dice)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="currentIndex">
+          <number>4</number>
+         </property>
+         <widget class="QWidget" name="page">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>707</width>
+            <height>273</height>
+           </rect>
+          </property>
+          <attribute name="label">
+           <string>平均骰子系数(Mean Dice)</string>
+          </attribute>
+          <layout class="QGridLayout" name="gridLayout_3">
+           <item row="0" column="1">
+            <widget class="QLabel" name="label_dice_u3d">
+             <property name="text">
+              <string>UNet3d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_dice_u2d">
+             <property name="text">
+              <string>UNet2d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QGraphicsView" name="graphicsView_dice_u3d"/>
+           </item>
+           <item row="2" column="0">
+            <widget class="QGraphicsView" name="graphicsView_dice_u2d"/>
+           </item>
+           <item row="2" column="2">
+            <widget class="QGraphicsView" name="graphicsView_dice_sff"/>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="label_dice_sff">
+             <property name="text">
+              <string>SFFNet</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="page_2">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>707</width>
+            <height>273</height>
+           </rect>
+          </property>
+          <attribute name="label">
+           <string>平均交并比(Mean lou)</string>
+          </attribute>
+          <layout class="QGridLayout" name="gridLayout_4">
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_lou_u2d">
+             <property name="text">
+              <string>UNet2d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QGraphicsView" name="graphicsView_lou_sff"/>
+           </item>
+           <item row="1" column="0">
+            <widget class="QGraphicsView" name="graphicsView_lou_u2d"/>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="label_lou_sff">
+             <property name="text">
+              <string>SFFNet</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QGraphicsView" name="graphicsView_lou_u3d"/>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="label_lou_u3d">
+             <property name="text">
+              <string>UNet3d</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="page_3">
+          <attribute name="label">
+           <string>精确率(Precision,Pre)</string>
+          </attribute>
+          <layout class="QGridLayout" name="gridLayout_5">
+           <item row="2" column="2">
+            <widget class="QGraphicsView" name="graphicsView_pre_sff"/>
+           </item>
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_pre_u2d">
+             <property name="text">
+              <string>UNet2d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QGraphicsView" name="graphicsView_pre_u2d"/>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="label_pre_sff">
+             <property name="text">
+              <string>SFFNet</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QGraphicsView" name="graphicsView_pre_u3d"/>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="label_pre_u3d">
+             <property name="text">
+              <string>UNet3d</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="page_4">
+          <attribute name="label">
+           <string>召回率(Recall, Rec)</string>
+          </attribute>
+          <layout class="QGridLayout" name="gridLayout_6">
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_rec_u2d">
+             <property name="text">
+              <string>UNet2d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QGraphicsView" name="graphicsView_rec_u2d"/>
+           </item>
+           <item row="2" column="2">
+            <widget class="QGraphicsView" name="graphicsView_rec_sff"/>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="label_rec_sff">
+             <property name="text">
+              <string>SFFNet</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QGraphicsView" name="graphicsView_rec_u3d"/>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="label_rec_u3d">
+             <property name="text">
+              <string>UNet3d</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="page_5">
+          <attribute name="label">
+           <string>准确率(Accuracy, Acc)</string>
+          </attribute>
+          <layout class="QGridLayout" name="gridLayout_7">
+           <item row="0" column="2">
+            <widget class="QLabel" name="label_acc_sff">
+             <property name="text">
+              <string>SFFNet</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QGraphicsView" name="graphicsView_acc_u2d"/>
+           </item>
+           <item row="2" column="2">
+            <widget class="QGraphicsView" name="graphicsView_acc_sff"/>
+           </item>
+           <item row="0" column="0">
+            <widget class="QLabel" name="label_acc_u2d">
+             <property name="text">
+              <string>UNet2d</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QGraphicsView" name="graphicsView_acc_u3d"/>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="label_acc_u3d">
+             <property name="text">
+              <string>UNet3d</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

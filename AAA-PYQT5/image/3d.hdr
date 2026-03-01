@@ -1,0 +1,19 @@
+ENVI
+description = {
+  Mosaic Result [Sun Mar 30 13:28:21 2025]}
+samples = 644
+lines   = 544
+bands   = 3
+header offset = 0
+file type = ENVI Standard
+data type = 1
+interleave = bsq
+sensor type = Unknown
+byte order = 0
+wavelength units = Unknown
+band names = {
+ R-3D (2021-83319-2-10x-roi2-mono_3.npy), 
+ G-3D (2021-83319-2-10x-roi2-mono_3.npy), 
+ B-3D (2021-83319-2-10x-roi2-mono_3.npy)}
+wavelength = {
+ 595.161290, 614.516129, 633.870968}

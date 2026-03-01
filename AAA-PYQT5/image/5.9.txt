@@ -1,0 +1,29 @@
+欢迎使用显微高光谱图像分割系统
+2025-05-09
+开始分割任务...
+分割任务完成，耗时: 1.59 秒
+用户选择的掩膜文件: H:/AAA-PYQT5/image/2021-83319-2-10x-roi2-mono_3.png
+评估指标计算结果：
+Mean Dice: 0.9766
+Mean IoU: 0.9543
+Precision: 0.9573
+Recall: 0.9967
+Accuracy: 0.9929
+用户选择的分割模型: UNet3d
+开始分割任务...
+分割任务完成，耗时: 0.94 秒
+评估指标计算结果：
+Mean Dice: 0.9801
+Mean IoU: 0.9609
+Precision: 0.9657
+Recall: 0.9949
+Accuracy: 0.9940
+用户选择的分割模型: WaveNet
+开始分割任务...
+分割任务完成，耗时: 2.94 秒
+评估指标计算结果：
+Mean Dice: 0.9819
+Mean IoU: 0.9644
+Precision: 0.9766
+Recall: 0.9872
+Accuracy: 0.9946
